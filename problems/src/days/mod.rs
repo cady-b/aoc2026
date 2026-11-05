@@ -1,8 +1,9 @@
 use aoc_plumbing::problem::{AocResult, Problem};
 
+// Let's make sure modules can easily import whatever they need.
 use crate::utils::*;
 
-/// convenient access to every solution to be run
+/// Convenient access to every solver.
 pub static DAYS: &[&Problem] = &[
   &d01::PROBLEM,
   &d02::PROBLEM,
