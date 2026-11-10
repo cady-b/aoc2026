@@ -10,7 +10,7 @@ pub static DAYS: &[&Problem] = &[
   &d03::PROBLEM,
   &d04::PROBLEM,
   &d05::PROBLEM,
-  //&d06::PROBLEM,
+  &d06::PROBLEM,
 ];
 
 mod d01;
@@ -18,3 +18,4 @@ mod d02;
 mod d03;
 mod d04;
 mod d05;
+mod d06;
