@@ -6,7 +6,7 @@ use crate::utils::*;
 /// Convenient access to every solver.
 pub static DAYS: &[&Problem] = &[
   &d01::PROBLEM,
-  //&d02::PROBLEM,
+  &d02::PROBLEM,
   //&d03::PROBLEM,
   //&d04::PROBLEM,
   //&d05::PROBLEM,
@@ -14,3 +14,4 @@ pub static DAYS: &[&Problem] = &[
 ];
 
 mod d01;
+mod d02;
